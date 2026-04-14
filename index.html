@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Rules Engine</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <form>
+        <h1>Shipping Rules Engine</h1>
+        <label for="total">Enter the total</label>
+        <input id="total" type="number" placeholder="$">
+
+        <label for="weight">Enter the weight</label>
+        <input id="weight" type="number" placeholder="$">
+
+
+        <label for="international">Is international?</label>
+        <select name="international" id="international">
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+        
+        
+        <label for="urgent">Is urgent?</label>
+        <select name="urgent" id="urgent">
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+
+        <button type="button" onclick="priceTotal()">Calculate</button>
+       
+        <p id="urgentMessage"></p>
+        <p id="priceTotal"></p>
+    </form>
+<script src="js/logic.js"></script>
+</body>
+</html>
